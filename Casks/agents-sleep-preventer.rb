@@ -1,6 +1,6 @@
 cask "agents-sleep-preventer" do
-  version "5.8.17"
-  sha256 "a0f4e56e2592bf8774138be41811e5a307552740f2122e4902d5559c280ac215"
+  version "5.8.18"
+  sha256 "a8fe05850609e543a810e43660b6865e035b8c89df6cf1b90dcc98208f8f2977"
 
   url "https://github.com/CharlonTank/agents-sleep-preventer/releases/download/v#{version}/AgentsSleepPreventer-#{version}.dmg"
   name "Agent Session Pilot"
